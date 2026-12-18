@@ -34,3 +34,9 @@ Docs: https://grafly.com/docs/developers/mcp · Privacy: https://grafly.com/lega
 Support: https://grafly.com/contact
 
 Graf your story.
+
+## MCP registry
+
+This repository is the public home of the Grafly MCP server listing. `server.json` is the entry
+published to the official MCP registry as `com.grafly/grafly`. The server itself is hosted at
+`https://api.grafly.com/mcp`; its source is not public.
