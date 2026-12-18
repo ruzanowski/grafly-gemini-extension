@@ -1,0 +1,11 @@
+{
+  "name": "grafly",
+  "version": "1.0.0",
+  "description": "Grafly, the data visualization tool: official statistics from the World Bank, IMF, Eurostat, Our World in Data, EIA and NATO, with source and license, as ready charts.",
+  "mcpServers": {
+    "grafly": {
+      "httpUrl": "https://api.grafly.com/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
